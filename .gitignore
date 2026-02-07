@@ -1,0 +1,76 @@
+# ====================================
+# EverShop Project .gitignore
+# ====================================
+
+# Dependencias
+node_modules/
+
+# Build y archivos generados
+.evershop/
+dist/
+build/
+.cache/
+
+# Logs
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Variables de entorno (contienen credenciales sensibles)
+.env
+.env.local
+.env.*.local
+
+# Sistema operativo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# IDE y editores
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+*.sublime-workspace
+*.sublime-project
+
+# Archivos temporales
+tmp/
+temp/
+*.tmp
+*.temp
+
+# Archivos de test coverage
+coverage/
+.nyc_output/
+
+# Media subida por usuarios (generalmente grande y específico del entorno)
+# Descomenta si no quieres incluir imágenes subidas
+# public/uploads/
+# media/
+
+# Base de datos local SQLite (si aplica)
+*.sqlite
+*.sqlite3
+*.db
+
+# Archivos de certificados (seguridad)
+*.pem
+*.key
+*.crt
+
+# Lock files opcionales (descomenta si prefieres no incluirlos)
+# package-lock.json
+# yarn.lock
+
+# Archivos de debug
+*.pid
+*.seed
+*.pid.lock
+
+# Carpeta de reportes
+reports/
+

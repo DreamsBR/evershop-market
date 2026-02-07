@@ -1,0 +1,133 @@
+/* =========================================
+   Ocultar Header Original de EverShop en Homepage
+   Este archivo solo afecta la página principal
+   ========================================= */
+
+/* Ocultar el header original de EverShop cuando estamos en la landing page */
+body:has(.marias-landing) header.header {
+  display: none !important;
+}
+
+body:has(.marias-landing) .header {
+  display: none !important;
+}
+
+/* Ocultar TODOS los elementos encima del contenido principal */
+body:has(.marias-landing) > header,
+body:has(.marias-landing) #root > header,
+body:has(.marias-landing) #__next > header,
+body:has(.marias-landing) #app > header {
+  display: none !important;
+}
+
+/* Ocultar el banner de "Free shipping" - múltiples selectores */
+body:has(.marias-landing) .announcement-bar,
+body:has(.marias-landing) [class*="announcement"],
+body:has(.marias-landing) [class*="shipping-banner"],
+body:has(.marias-landing) [class*="promo-bar"],
+body:has(.marias-landing) [class*="banner"],
+body:has(.marias-landing) [class*="top-banner"],
+body:has(.marias-landing) [class*="promo"],
+body:has(.marias-landing) [class*="notice-bar"] {
+  display: none !important;
+}
+
+/* Ocultar elementos con emojis de envío */
+body:has(.marias-landing) div:has(> span:contains("🚚")),
+body:has(.marias-landing) div:has(> span:contains("✨")),
+body:has(.marias-landing) [class*="free"],
+body:has(.marias-landing) .promotional-banner {
+  display: none !important;
+}
+
+/* Ocultar la sección "Foo List" */
+body:has(.marias-landing) .foo-list,
+body:has(.marias-landing) [class*="foo-list"],
+body:has(.marias-landing) [class*="FooList"],
+body:has(.marias-landing) [class*="foo_list"] {
+  display: none !important;
+}
+
+/* Ocultar cualquier elemento que contenga el texto de envío gratis */
+body:has(.marias-landing) .top-bar,
+body:has(.marias-landing) .topbar,
+body:has(.marias-landing) [class*="topbar"],
+body:has(.marias-landing) [class*="top-bar"] {
+  display: none !important;
+}
+
+/* Ocultar divs antes del área de content */
+body:has(.marias-landing) #app > div:first-child:not(:has(.marias-landing)) {
+  display: none !important;
+}
+
+/* Ocultar los breadcrumbs (migas de pan "home > evershop") */
+body:has(.marias-landing) .breadcrumb {
+  display: none !important;
+}
+
+body:has(.marias-landing) .breadcrumbs {
+  display: none !important;
+}
+
+body:has(.marias-landing) nav[aria-label="breadcrumb"] {
+  display: none !important;
+}
+
+body:has(.marias-landing) [data-slot="breadcrumb"] {
+  display: none !important;
+}
+
+body:has(.marias-landing) .page-width nav {
+  display: none !important;
+}
+
+/* Ocultar el contenedor padre del breadcrumb (page-width con py-5) */
+body:has(.marias-landing) .page-width > .py-5 {
+  display: none !important;
+}
+
+body:has(.marias-landing) .page-width:has([data-slot="breadcrumb"]) {
+  display: none !important;
+}
+
+/* Asegurar que el contenido de la landing page ocupe todo el viewport */
+body:has(.marias-landing) #app {
+  padding-top: 0 !important;
+}
+
+body:has(.marias-landing) .main-content-inner {
+  padding-top: 0 !important;
+  max-width: 100% !important;
+}
+
+/* Quitar cualquier margin o padding del contenedor principal */
+body:has(.marias-landing) main.content {
+  margin: 0 !important;
+  padding: 0 !important;
+}
+
+body:has(.marias-landing) .page-width {
+  max-width: 100% !important;
+  padding: 0 !important;
+}
+
+/* Ocultar cualquier navegación secundaria que no sea la nuestra */
+body:has(.marias-landing) .site-navigation {
+  display: none !important;
+}
+
+body:has(.marias-landing) .main-nav:not(.ml-header__nav) {
+  display: none !important;
+}
+
+/* Ocultar todo lo que esté ANTES del contenido de la landing */
+body:has(.marias-landing) #app > div:not(:has(.marias-landing)):not(main):not(.content) {
+  display: none !important;
+}
+
+/* Forzar que la landing sea el primer elemento visible */
+body:has(.marias-landing) {
+  padding-top: 0 !important;
+  margin-top: 0 !important;
+}
